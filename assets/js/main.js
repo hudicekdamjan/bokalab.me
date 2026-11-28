@@ -59,6 +59,9 @@ const HOURS = {1: [9, 16], 2: [9, 16], 3: [9, 16], 4: [9, 16], 5: [9, 16], 6: [9
   }));
   document.addEventListener('click', e => { if (!e.target.closest('.dd')) document.querySelectorAll('.dd.open').forEach(d => d.classList.remove('open')); });
 
+  /* ---------- mobilni: duži tekstovi zatvoreni ---------- */
+  if (matchMedia('(max-width:700px)').matches) document.querySelectorAll('details.mfold').forEach(d => d.open = false);
+
   /* ---------- mobilni meni ---------- */
   const burger = document.querySelector('.burger'), mnav = document.getElementById('mnav');
   const setMenu = open => { if (!burger || !mnav) return; mnav.hidden = !open; burger.setAttribute('aria-expanded', open); document.body.classList.toggle('menu-open', open); };
