@@ -1,0 +1,24 @@
+# Render Blueprint: statički sajt bez build koraka
+services:
+  - type: web
+    name: bokalab-sajt
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    headers:
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=604800
+    routes:
+      - type: rewrite
+        source: /usluge
+        destination: /usluge.html
+      - type: rewrite
+        source: /radovi
+        destination: /radovi.html
+      - type: rewrite
+        source: /o-nama
+        destination: /o-nama.html
+      - type: rewrite
+        source: /kontakt
+        destination: /kontakt.html
