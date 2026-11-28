@@ -65,6 +65,42 @@
     if (I && I !== 'none') splitTop(I).reverse().forEach(g => paintGradient(ctx, g, w, h));
     ctx.restore();
     if (C && !isTransparent(C)) { ctx.lineWidth = bw; ctx.strokeStyle = C; rr(ctx, bw / 2, bw / 2, w - bw, h - bw, r.map(x => Math.max(0, x - bw / 2))); ctx.stroke(); }
+    if (el.matches(TEXT)) { ctx.setTransform(DPR, 0, 0, DPR, 0, 0); paintText(el, cv); }
+  }
+
+
+  /* ---------- tekst i ikonice na svijetlim dugmadima: Samsung bi tamni tekst na silu posvijetlio ---------- */
+  const TEXT = '.btn.p,.btn.wa,.btn.ml,.wa-btn,.ch.wa,.ch.ml,.promo,.pill,.tbc-ring';
+  function paintText(el, cv) {
+    const ctx = cv.getContext('2d'); const er = el.getBoundingClientRect();
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {acceptNode: n => n.nodeValue.trim() && !n.parentElement.closest('svg,canvas') ? 1 : 2});
+    let n;
+    while ((n = walker.nextNode())) {
+      const pe = n.parentElement, cs = getComputedStyle(pe);
+      if (cs.display === 'none' || cs.visibility === 'hidden') continue;
+      const col = pe.dataset.sxCol || cs.color; pe.dataset.sxCol = col;
+      ctx.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`; ctx.fillStyle = col; ctx.textBaseline = 'alphabetic';
+      const deco = cs.textDecorationLine || '';
+      const txt = n.nodeValue, re = /\S+/g; let m;
+      while ((m = re.exec(txt))) {
+        const r = document.createRange(); r.setStart(n, m.index); r.setEnd(n, m.index + m[0].length);
+        const rc = r.getClientRects()[0]; if (!rc || !rc.width) continue;
+        const mt = ctx.measureText(m[0]); const asc = mt.fontBoundingBoxAscent || parseFloat(cs.fontSize) * .8, desc = mt.fontBoundingBoxDescent || parseFloat(cs.fontSize) * .2;
+        const x = rc.left - er.left, y = rc.top - er.top + (rc.height - asc - desc) / 2 + asc;
+        ctx.fillText(m[0], x, y);
+        if (/underline/.test(deco)) ctx.fillRect(x, y + 2, rc.width, 1.5);
+        if (/line-through/.test(deco)) ctx.fillRect(x, y - asc * .32, rc.width, 1.5);
+      }
+    }
+    el.querySelectorAll('svg').forEach(svg => {
+      const sr = svg.getBoundingClientRect(); if (!sr.width) return;
+      const col = svg.dataset.sxCol || getComputedStyle(svg).color; svg.dataset.sxCol = col;
+      const clone = svg.cloneNode(true); clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg'); clone.setAttribute('width', sr.width); clone.setAttribute('height', sr.height);
+      const img = new Image();
+      img.onload = () => ctx.drawImage(img, sr.left - er.left, sr.top - er.top, sr.width, sr.height);
+      img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(clone).replace(/currentColor/g, col));
+    });
+    el.classList.add('sx-t');
   }
 
   /* ---------- slike i SVG ilustracije -> canvas ---------- */
