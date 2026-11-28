@@ -1,10 +1,3 @@
-/* Samsung Internet sam prefarbava sajtove u tamnom modu: učitaj zaštitu dizajna samo za njega */
-if (/SamsungBrowser/i.test(navigator.userAgent)) {
-  const me = document.currentScript, sx = document.createElement('script');
-  sx.src = (me ? me.src : 'assets/js/main.js').replace(/main\.js(\?.*)?$/, 'samsung-fix.js$1');
-  document.head.appendChild(sx);
-}
-
 /* BokaLab.me: skripta sajta
    ===== PODEŠAVANJA KONTAKTA ===== */
 const PHONE = '38269848832';          // samo cifre, bez + (za WhatsApp i Viber)
