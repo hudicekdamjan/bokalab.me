@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="sr-Latn-ME"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><meta name="color-scheme" content="light dark">
+<title>BokaLab test boja</title>
+<style>
+body{margin:0;background:#1B222B;color:#F3F6F9;font:16px/1.5 system-ui,sans-serif;padding:16px}
+h1{font-size:22px;margin:0 0 6px}p{margin:4px 0 14px;color:#A9B7C6;font-size:14px}
+.row{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:center;margin:10px 0}
+.box{height:64px;border-radius:12px}
+.css{background:#FF5A1F}.grad{background:linear-gradient(180deg,#FFE14D,#FF5A1F)}.white{background:#fff}
+canvas,img{display:block;width:100%;height:64px;border-radius:12px}
+code{background:#29313B;padding:2px 6px;border-radius:6px;font-size:12px;word-break:break-all}
+.ok{color:#5BEA92}.no{color:#FF9A6B}
+</style></head><body>
+<h1>Test boja za Samsung</h1>
+<p>Otvori ovu stranicu u Samsung Internetu sa uključenim tamnim modom i pošalji screenshot. Sva 4 narandžasta polja treba da budu ISTE boje.</p>
+<div class="row"><b>1. CSS boja</b><div class="box css"></div></div>
+<div class="row"><b>2. CSS preliv</b><div class="box grad"></div></div>
+<div class="row"><b>3. Canvas</b><canvas id="cv" width="600" height="128"></canvas></div>
+<div class="row"><b>4. Slika (PNG)</b><img id="im" alt="test"></div>
+<div class="row"><b>5. Bijelo CSS</b><div class="box white"></div></div>
+<p id="info"></p>
+<script>
+const c=document.getElementById('cv').getContext('2d');const g=c.createLinearGradient(0,0,0,128);g.addColorStop(0,'#FFE14D');g.addColorStop(1,'#FF5A1F');c.fillStyle=g;c.fillRect(0,0,600,128);
+const t=document.createElement('canvas');t.width=600;t.height=128;const x=t.getContext('2d');x.fillStyle=g;const g2=x.createLinearGradient(0,0,0,128);g2.addColorStop(0,'#FFE14D');g2.addColorStop(1,'#FF5A1F');x.fillStyle=g2;x.fillRect(0,0,600,128);document.getElementById('im').src=t.toDataURL('image/png');
+const ua=navigator.userAgent,sam=/SamsungBrowser/i.test(ua),dark=matchMedia('(prefers-color-scheme: dark)').matches;
+document.getElementById('info').innerHTML='Samsung Internet prepoznat: <b class="'+(sam?'ok':'no')+'">'+(sam?'DA':'NE')+'</b><br>Telefon javlja tamni mod: <b>'+(dark?'DA':'NE')+'</b><br><code>'+ua.replace(/[<>&]/g,'')+'</code>';
+</script></body></html>

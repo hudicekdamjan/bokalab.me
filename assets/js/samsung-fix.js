@@ -72,7 +72,8 @@
   function svgToCanvas(svg) {
     if (svg.dataset.sx) return; svg.dataset.sx = 1;
     const w = svg.clientWidth || svg.getBoundingClientRect().width, h = svg.clientHeight || svg.getBoundingClientRect().height; if (!w || !h) { delete svg.dataset.sx; return; }
-    const clone = svg.cloneNode(true); clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg'); clone.setAttribute('width', w); clone.setAttribute('height', h);
+    svg.querySelectorAll('*').forEach(n => { if (getComputedStyle(n).display === 'none') n.setAttribute('data-sxhide', ''); });
+    const clone = svg.cloneNode(true); clone.querySelectorAll('[data-sxhide]').forEach(n => n.remove()); clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg'); clone.setAttribute('width', w); clone.setAttribute('height', h);
     clone.querySelectorAll('[class]').forEach(n => n.removeAttribute('class'));
     clone.insertAdjacentHTML('afterbegin', '<style>text{font-family:Montserrat,Inter,sans-serif}</style>' + defs);
     const img = new Image(), cv = document.createElement('canvas');
@@ -109,7 +110,7 @@
   const page = document.createElement('canvas'); page.className = 'sx-page'; page.setAttribute('aria-hidden', 'true'); document.body.prepend(page);
   function paintPage() { const w = innerWidth, h = innerHeight; page.width = w * DPR; page.height = h * DPR; const c = page.getContext('2d'); c.fillStyle = '#1B222B'; c.fillRect(0, 0, page.width, page.height); }
 
-  const BOX = '.tbc-ring,.shot .bar i,.promo,header,.band.alt,.band.lang,.top,.trust,footer,.card,.btn,.wa-btn,.ch,.ic,.di,.pill,.badge,.lang-sw,.burger,.tabbar,.fab,.hours,.plan,.lcard,.lg,.cta,.proj,.shot .bar,.tags span,.mqg a,.mchips a,.cities span,.tech li,.notebox,.chips label,.st,.mnav,.ddp,dialog,.mclose button,.toast div,.n,.k,.today dt';
+  const BOX = '.regions>div,.scene-cards>div,.scene-cards .sl i,.scene-cards .dot,.tbc-ring,.shot .bar i,.promo,header,.band.alt,.band.lang,.top,.trust,footer,.card,.btn,.wa-btn,.ch,.ic,.di,.pill,.badge,.lang-sw,.burger,.tabbar,.fab,.hours,.plan,.lcard,.lg,.cta,.proj,.shot .bar,.tags span,.mqg a,.mchips a,.cities span,.tech li,.notebox,.chips label,.st,.mnav,.ddp,dialog,.mclose button,.toast div,.n,.k,.today dt';
   const IMGS = '.brand img,.ft img,.shot img,.ov img';
   const SVGS = '.scene svg,.illw svg,.portrait svg';
   function wrapStar() {
