@@ -1,24 +1,36 @@
-# Render Blueprint: statički sajt bez build koraka
+# Render Blueprint: statički sajt. Build generiše public/ (stranice, sitemap, robots.txt).
+# Ako Python nije dostupan u build okruženju, koristi se već generisan public/ iz repozitorijuma.
 services:
   - type: web
     name: bokalab-sajt
     runtime: static
-    buildCommand: ""
-    staticPublishPath: .
+    buildCommand: python3 build.py || echo "Koristim postojeći public/"
+    staticPublishPath: public
+    pullRequestPreviewsEnabled: false
     headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
       - path: /assets/*
         name: Cache-Control
-        value: public, max-age=604800
+        value: public, max-age=2592000
     routes:
-      - type: rewrite
-        source: /usluge
-        destination: /usluge.html
-      - type: rewrite
-        source: /radovi
-        destination: /radovi.html
-      - type: rewrite
-        source: /o-nama
-        destination: /o-nama.html
-      - type: rewrite
-        source: /kontakt
-        destination: /kontakt.html
+      # stare adrese (prethodna verzija sajta) -> nove, trajno preusmjerenje
+      - type: redirect
+        source: /index.html
+        destination: /
+      - type: redirect
+        source: /usluge.html
+        destination: /usluge/
+      - type: redirect
+        source: /radovi.html
+        destination: /radovi/
+      - type: redirect
+        source: /o-nama.html
+        destination: /o-nama/
+      - type: redirect
+        source: /kontakt.html
+        destination: /kontakt/

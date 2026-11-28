@@ -1,70 +1,71 @@
 # BokaLab.me: web sajt
 
-Statički sajt studija BokaLab.me (HTML, CSS, JavaScript). Nema build koraka ni zavisnosti, pa ga je dovoljno postaviti na hosting.
+Statički, višejezični sajt (crnogorski i engleski) kreativnog digitalnog studija BokaLab. Sajt pravi mali Python generator: bez frameworka i bez zavisnosti, samo standardna Python biblioteka.
 
 ## Struktura
 
 ```
-index.html        Početna
-usluge.html       Usluge i paketi
-radovi.html       Portfolio sa filterom
-o-nama.html       O nama
-kontakt.html      Kontakt forma, email i WhatsApp
-404.html          Stranica "nije pronađeno"
-assets/css/       Stilovi
-assets/js/        Skripte (usluge, radovi, kontakt forma)
-assets/img/       Logo
-favicon.*, apple-touch-icon.png, android-chrome-*.png, site.webmanifest, og-image.png
-robots.txt, sitemap.xml
-render.yaml       Podešavanje za Render
-.nojekyll         Za GitHub Pages
+build.py              generator: šabloni, SEO, schema.org, sitemap, hreflang
+content/services.py   11 servisnih stranica (ME + EN): tekstovi, FAQ, ključne riječi
+content/blog.py       blog članci (ME)
+content/scene.py      ilustracija na početnoj
+content/qr_matrix.txt pravi QR kod za ilustracije (vodi na stranicu QR menija)
+static/               fajlovi koji se kopiraju 1:1 (CSS, JS, fontovi, slike, favicon, manifest)
+tools/seo_audit.py    automatska SEO provjera izgrađenog sajta
+public/               GOTOV SAJT (generiše se, ovo se objavljuje)
+render.yaml           podešavanje za Render
+.github/workflows/    automatska objava na GitHub Pages
+SEO-IZVJESTAJ.md      šta je urađeno i šta je još potrebno da uradite vi
+SEO-MAPA-STRANICA.md  svaka stranica sa naslovom i ciljnim frazama (generiše se)
 ```
 
-## Kontakt podešavanja
-
-Sve je na vrhu sekcije "PODEŠAVANJA KONTAKTA" u `assets/js/main.js`:
-
-- `EMAIL`: adresa na koju stižu upiti sa forme (trenutno `bokalab.me@gmail.com`).
-  Forma šalje poruke preko besplatnog servisa FormSubmit.co. **Prvi put** kad neko pošalje formu,
-  na tu adresu stiže mejl od FormSubmit-a sa dugmetom **Activate**. Kliknite na njega jednom
-  i od tada sve poruke stižu normalno. Pošaljite sami jednu probnu poruku čim sajt bude online.
-- `WHATSAPP`: broj u međunarodnom formatu, samo cifre (npr. `38267123456`).
-  Dok je prazan, WhatsApp dugme i kontakt su sakriveni. Kad ga upišete, svuda se pojavljuju.
-
-## Pokretanje lokalno
-
-Otvorite `index.html` duplim klikom. Za rad identičan serveru:
+## Rad sa sajtom
 
 ```bash
-python3 -m http.server 8000
+python3 build.py
 ```
 
-pa otvorite http://localhost:8000
+Ovo generiše cijeli sajt u `public/`, zajedno sa `sitemap.xml`, `robots.txt` i `404.html`.
 
-## Objava na GitHub Pages
+```bash
+python3 tools/seo_audit.py
+```
 
-1. Napravite novi repozitorijum na github.com (npr. `bokalab-sajt`).
-2. Uploadujte sve fajlove iz ovog foldera (Add file → Upload files) ili preko git-a:
-   ```bash
-   git remote add origin https://github.com/KORISNIK/bokalab-sajt.git
-   git push -u origin main
-   ```
-3. Settings → Pages → Source: **Deploy from a branch**, Branch: **main**, folder **/ (root)** → Save.
-4. Za minut-dva sajt je na `https://KORISNIK.github.io/bokalab-sajt/`.
+Ovo provjerava naslove, opise, H1, linkove, hreflang, JSON-LD i sitemap.
 
-**Svoj domen (bokalab.me):** Settings → Pages → Custom domain → `bokalab.me`, pa kod registrara domena
-dodajte DNS zapise koje GitHub prikaže (A zapisi za `@` i CNAME `www` → `KORISNIK.github.io`).
-Uključite **Enforce HTTPS** kad postane dostupno.
+```bash
+python3 build.py --preview
+```
 
-## Objava na Render
+Ovo pravi verziju za pregled bez servera u `preview/`: otvorite `preview/index.html` duplim klikom.
 
-1. Prvo stavite projekat na GitHub (korak 1–2 iznad).
-2. Na render.com: **New → Blueprint**, izaberite repozitorijum. Render pročita `render.yaml` i napravi statički sajt.
-   (Ili: **New → Static Site**, Build Command ostavite prazno, Publish Directory: `.`)
-3. Sajt je na `https://bokalab-sajt.onrender.com`. Svaki push na GitHub automatski ažurira sajt.
-4. Svoj domen: Settings → Custom Domains → dodajte `bokalab.me` i podesite DNS kako Render kaže.
+Lokalni server, za pregled identičan produkciji:
 
-## Prije objave
+```bash
+cd public && python3 -m http.server 8000
+```
 
-- Projekti u sekciji "Radovi" i cijene paketa su primjeri: zamijenite ih pravim u `assets/js/main.js` (niz `proj`) i `usluge.html`.
-- Ako domen nije `bokalab.me`, promijenite adresu u `sitemap.xml`, `robots.txt` i `<link rel="canonical">` / `og:image` u HTML fajlovima.
+Zatim otvorite http://localhost:8000
+
+### Najčešće izmjene
+
+- **Telefon, email, Google Analytics, Search Console:** na vrhu `build.py` (PODEŠAVANJA). Radno vrijeme i broj za WhatsApp/Viber su i na vrhu `static/assets/js/main.js`.
+- **Tekst usluge:** `content/services.py`.
+- **Novi blog članak:** dodajte novi zapis u `content/blog.py`, pa pokrenite `python3 build.py`. Stranica, link u blogu i sitemap se prave automatski.
+- **Nova usluga:** dodajte zapis u `content/services.py` (oba jezika), pa ponovo pokrenite build. Usluga se automatski pojavljuje u meniju, podnožju, sitemapu i ima hreflang.
+
+Nakon svake izmjene pokrenite `python3 build.py` i `python3 tools/seo_audit.py`, pa commit-ujte i `public/`.
+
+## Objava
+
+### GitHub Pages (preporučeno)
+1. Stavite repozitorijum na GitHub.
+2. **Settings → Pages → Source: GitHub Actions.**
+3. Svaki push na `main` pokreće `.github/workflows/pages.yml`. Workflow gradi sajt, pokreće SEO provjeru i objavljuje `public/`.
+4. Domen: Settings → Pages → Custom domain → `bokalab.me`, pa kod registrara domena dodajte DNS zapise koje GitHub navede (A zapisi za `@` i CNAME `www`). Uključite **Enforce HTTPS**.
+
+### Render
+1. Na render.com: **New → Blueprint**, izaberite repozitorijum. `render.yaml` podešava statički sajt (build `python3 build.py`, objavljuje `public/`).
+2. Settings → Custom Domains → `bokalab.me` i `www.bokalab.me`, pa podesite DNS kako Render navede. Render automatski preusmjerava http na https i www na glavni domen.
+
+Koristite **jedan** hosting za domen bokalab.me. Ako su oba aktivna, drugi će imati samo podadresu (npr. `*.onrender.com`).
