@@ -33,13 +33,18 @@
 
 Detaljno: [Cjenovnik](https://www.bokalab.me/cjenovnik/)
 
-- Web sajtovi, online prodavnice, aplikacije, SEO, logo, foto i video: cijena po mjeri; besplatna ponuda obično u roku od jednog radnog dana
-  - Start: do 5 stranica, crnogorski i engleski, prilagođen telefonu, osnovni SEO, SSL
-  - Biznis: do 10 stranica, galerija, forma za upit, SEO za svaku stranicu, Google Search Console i Google Business profil
-  - Turizam Pro: do 15 stranica, upit za rezervaciju, stranice soba i tura, treći jezik gratis, napredni SEO
-- Održavanje sajta: cijena po mjeri (zavisi od veličine sajta i potreba); može uključivati hosting, domen, sigurnosne kopije, praćenje rada i izmjene obično u roku od 24 h
-- QR meni (fiksno, postavljanje uključeno): 6 €/mj ili 45 €/god
-- QR meni Plus (fiksno): 7 €/mj ili 70 €/god
+- Web sajtovi (jednokratno plaćanje, uz godišnje održavanje); konačna cijena se može prilagoditi budžetu, besplatna ponuda obično u roku od jednog radnog dana
+  - Start od 100 €: do 5 stranica, crnogorski i engleski, prilagođen telefonu, osnovni SEO, SSL
+  - Biznis od 250 € (najpopularnije): do 10 stranica, galerija, forma za upit, SEO za svaku stranicu, Google Search Console i Google Business profil
+  - Turizam Pro od 400 €: do 15 stranica, upit za rezervaciju, stranice soba i tura, treći jezik gratis, napredni SEO
+- Održavanje sajta: od 200 € godišnje ili od 25 € mjesečno, zavisno od sajta (hosting, domen, sigurnosne kopije, praćenje rada, izmjene obično u roku od 24 h)
+- Dodatni jezik: 20 € (akcija: treći jezik gratis, svaki sljedeći 15 €)
+- Redizajn sajta, online prodavnice, mobilne aplikacije i backend: po mjeri
+- Lokalni SEO start: 150 € (praznični popust 30%); SEO mjesečno: 120 €/mj ili 1000 €/god
+- Logo: 100 €; Brend paket: 200 € (praznični popust 40%); Foto sesija: od 150 € (popust 30%); Kratki video (reel): od 200 € (popust 50%)
+- QR meni: 5 €/mj ili 45 €/god (postavljanje uključeno)
+- QR meni Plus: 7 €/mj ili 70 €/god
+- Dodaci za QR meni: fotografisanje jela 80 €, veća izmjena menija 20 €, unos menija uključen, drugi objekat istog vlasnika −50%
 - QR naručivanje (uskoro): 10 €/mj ili 100 €/god
 
 ## Radovi
@@ -54,7 +59,7 @@ Detaljno: [Cjenovnik](https://www.bokalab.me/cjenovnik/)
 
 ### Koliko košta izrada sajta?
 
-Cijenu pravimo po mjeri, jer zavisi od broja stranica, jezika i funkcija koje vam trebaju. Pošaljite nam par rečenica o vašem biznisu i dobićete besplatnu ponudu sa tačnom cijenom, obično u roku od jednog radnog dana.
+Paketi kreću od 100 € (Start), 250 € (Biznis) i 400 € (Turizam Pro), uz godišnje održavanje od 200 €. Konačnu cijenu prilagođavamo vašim potrebama i budžetu, a besplatnu ponudu dobijate obično u roku od jednog radnog dana.
 
 ### Koliko traje izrada sajta?
 
@@ -66,7 +71,7 @@ Da. Svaki sajt dobija osnovnu SEO optimizaciju: jedinstvene naslove i opise stra
 
 ### Koliko košta održavanje sajta?
 
-Cijenu održavanja pravimo po mjeri, jer sajtovi nisu isti i ne traže svi isto održavanje. Može uključivati hosting, domen, sigurnosne kopije, praćenje rada sajta i izmjene sadržaja, obično u roku od 24 sata, zavisno od obima.
+Održavanje košta od 200 € godišnje (ili od 25 € mjesečno), jer nije svaki sajt isti za održavanje. Uključuje hosting, domen, sigurnosne kopije, praćenje rada sajta i izmjene sadržaja, obično u roku od 24 sata, zavisno od obima.
 
 ### Da li pravite online prodavnice?
 
