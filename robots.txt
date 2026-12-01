@@ -1,4 +1,3 @@
+# DEMO: ne indeksirati
 User-agent: *
-Allow: /
-
-Sitemap: https://bokalab.me/sitemap.xml
+Disallow: /
