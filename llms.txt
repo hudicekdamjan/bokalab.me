@@ -1,0 +1,88 @@
+# BokaLab – Web Dizajn i Izrada Sajtova
+
+> BokaLab je digitalni studio iz Kotora (Crna Gora) za web dizajn, izradu prezentacionih sajtova i online prodavnica (e-commerce), redizajn postojećih sajtova, optimizaciju brzine i SEO optimizaciju. Radi primarno za firme u Crnoj Gori (Kotor, Budva, Herceg Novi, Podgorica i cijela Crna Gora) i u Srbiji (Beograd, Novi Sad i cijela Srbija).
+
+## Osnovni podaci
+
+- Naziv: BokaLab – Web Dizajn i Izrada Sajtova (skraćeno: BokaLab)
+- Sajt: https://www.bokalab.me/
+- Lokacija: Kotor, Boka Kotorska, Crna Gora
+- Područje rada: Crna Gora (primarno) i Srbija; dogovor može u potpunosti da ide online
+- Telefon, WhatsApp i Viber: +382 69 848 832
+- Email: bokalab.me@gmail.com
+- Radno vrijeme: ponedjeljak–petak 9–16 h, subota 9–12 h (upite primamo uvijek)
+- Jezici sajtova: crnogorski/srpski i engleski su uključeni, ostali po dogovoru
+- Instagram: https://www.instagram.com/bokalab.me/
+- Facebook: https://www.facebook.com/profile.php?id=61596755294323
+
+## Usluge
+
+- [Izrada web sajtova](https://www.bokalab.me/usluge/izrada-web-sajtova/): moderni, brzi prezentacioni i poslovni sajtovi, prilagođeni telefonu, sa osnovnom SEO optimizacijom
+- [Web dizajn](https://www.bokalab.me/usluge/web-dizajn-crna-gora/): dizajn po mjeri brenda i korisničko iskustvo (UX)
+- [Izrada online prodavnica](https://www.bokalab.me/usluge/izrada-online-prodavnica/): web shop sa katalogom, korpom, naručivanjem, plaćanjem i SEO za proizvode
+- [Redizajn sajtova](https://www.bokalab.me/usluge/redizajn-web-sajtova/): modernizacija starih sajtova i optimizacija brzine, uz čuvanje Google pozicija
+- [SEO optimizacija](https://www.bokalab.me/usluge/seo-optimizacija/): tehnički, on-page i lokalni SEO, Google Business profil
+- Sajtovi za [restorane](https://www.bokalab.me/usluge/izrada-sajtova-za-restorane/), [hotele i apartmane](https://www.bokalab.me/usluge/izrada-sajtova-za-hotele-i-apartmane/) i [turističke agencije](https://www.bokalab.me/usluge/izrada-sajtova-za-turisticke-agencije/)
+- [QR meniji](https://www.bokalab.me/usluge/izrada-qr-menija/) i [digitalni meniji](https://www.bokalab.me/usluge/personalizovani-digitalni-meniji/) za restorane, kafiće, barove i hotele
+- [Mobilne aplikacije](https://www.bokalab.me/usluge/mobilne-aplikacije/) za Android i iOS
+- [Backend i API integracije](https://www.bokalab.me/usluge/backend-i-api-integracije/)
+- [Dizajn logotipa i brending](https://www.bokalab.me/usluge/dizajn-logotipa/)
+- [Fotografija i video](https://www.bokalab.me/usluge/fotografisanje-i-video-za-sajt/)
+
+## Paketi i cijene
+
+Detaljno: [Cjenovnik](https://www.bokalab.me/cjenovnik/)
+
+- Web sajtovi, online prodavnice, aplikacije, SEO, logo, foto i video: cijena po mjeri; besplatna ponuda obično u roku od jednog radnog dana
+  - Start: do 5 stranica, crnogorski i engleski, prilagođen telefonu, osnovni SEO, SSL
+  - Biznis: do 10 stranica, galerija, forma za upit, SEO za svaku stranicu, Google Search Console i Google Business profil
+  - Turizam Pro: do 15 stranica, upit za rezervaciju, stranice soba i tura, treći jezik gratis, napredni SEO
+- Održavanje sajta (fiksno): 210 € godišnje ili 25 € mjesečno; hosting, domen, sigurnosne kopije, praćenje rada, izmjene obično u roku od 24 h
+- QR meni (fiksno, postavljanje uključeno): 6 €/mj ili 45 €/god
+- QR meni Plus (fiksno): 7 €/mj ili 70 €/god
+- QR naručivanje (uskoro): 10 €/mj ili 100 €/god
+
+## Radovi
+
+- [Autouvoz.me](https://autouvoz.me): sajt za uvoz automobila (objavljen)
+- [Boka Seafood](https://bokaseafood.com): sajt restorana i farme školjki, Risan i Perast (objavljen)
+- Red Taxi Kotor i Tivat: sajt taxi službe (u izradi, javni pregled)
+- Dovero Group: sajt za servis jahti (u izradi, javni pregled)
+- Pregled svih radova: [Radovi](https://www.bokalab.me/radovi/)
+
+## Česta pitanja
+
+### Koliko košta izrada sajta?
+
+Cijenu pravimo po mjeri, jer zavisi od broja stranica, jezika i funkcija koje vam trebaju. Pošaljite nam par rečenica o vašem biznisu i dobićete besplatnu ponudu sa tačnom cijenom, obično u roku od jednog radnog dana.
+
+### Koliko traje izrada sajta?
+
+Jednostavan sajt je gotov za oko dvije nedjelje, a veći sajtovi za četiri do šest nedjelja. Najviše zavisi od toga koliko brzo dobijemo tekstove i fotografije.
+
+### Da li je SEO optimizacija uključena u izradu sajta?
+
+Da. Svaki sajt dobija osnovnu SEO optimizaciju: jedinstvene naslove i opise stranica, brzo učitavanje, prilagođenost telefonu, strukturirane podatke i sitemap. Za bolju vidljivost na Google-u nudimo i lokalni SEO, Google Business profil i mjesečnu SEO optimizaciju.
+
+### Koliko košta održavanje sajta?
+
+Održavanje košta 210 € godišnje ili 25 € mjesečno. Uključuje hosting, domen, sigurnosne kopije, praćenje rada sajta i izmjene sadržaja, obično u roku od 24 sata, zavisno od obima.
+
+### Da li pravite online prodavnice?
+
+Da. Pravimo online prodavnice (web shop) po mjeri: katalog proizvoda, korpu, naručivanje i povezivanje sa načinima plaćanja i dostave, uz brzo učitavanje i SEO za stranice proizvoda.
+
+### Da li radite za klijente iz Srbije?
+
+Da. Pored Crne Gore radimo za firme iz Beograda, Novog Sada i cijele Srbije. Sav dogovor ide online: razgovor telefonom ili video pozivom, dizajn na pregled preko linka i dogovor preko WhatsApp-a i Vibera.
+
+## Važne stranice
+
+- [Početna](https://www.bokalab.me/)
+- [Usluge](https://www.bokalab.me/usluge/)
+- [Cjenovnik](https://www.bokalab.me/cjenovnik/)
+- [Radovi](https://www.bokalab.me/radovi/)
+- [O nama](https://www.bokalab.me/o-nama/)
+- [Blog](https://www.bokalab.me/blog/)
+- [Kontakt](https://www.bokalab.me/kontakt/)
+- [English version](https://www.bokalab.me/en/)

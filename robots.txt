@@ -1,3 +1,31 @@
-# DEMO: ne indeksirati
+# BokaLab – Web Dizajn i Izrada Sajtova
+# Dozvoljeni su svi pretraživači i AI alati (Google, Bing, ChatGPT, Gemini, Claude, Perplexity).
+
 User-agent: *
-Disallow: /
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://www.bokalab.me/sitemap.xml

@@ -1,285 +1,499 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://bokalab.me/</loc><lastmod>2026-11-28</lastmod><priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/"/>
+  <url>
+    <loc>https://www.bokalab.me/blog/brzina-sajta-zasto-svaka-sekunda-kosta-goste/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/brzina-sajta-zasto-svaka-sekunda-kosta-goste/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/website-speed-why-every-second-costs-you-guests/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/brzina-sajta-zasto-svaka-sekunda-kosta-goste/"/>
   </url>
-  <url><loc>https://bokalab.me/usluge/</loc><lastmod>2026-11-28</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/"/>
+  <url>
+    <loc>https://www.bokalab.me/blog/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/"/>
   </url>
-  <url><loc>https://bokalab.me/usluge/izrada-web-sajtova/</loc><lastmod>2026-11-28</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/izrada-web-sajtova/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/website-development/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/izrada-web-sajtova/"/>
+  <url>
+    <loc>https://www.bokalab.me/blog/kako-ai-pretraga-mijenja-nacin-na-koji-klijenti-nalaze-firme/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/kako-ai-pretraga-mijenja-nacin-na-koji-klijenti-nalaze-firme/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/how-ai-search-changes-how-customers-find-businesses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/kako-ai-pretraga-mijenja-nacin-na-koji-klijenti-nalaze-firme/"/>
   </url>
-  <url><loc>https://bokalab.me/usluge/web-dizajn-crna-gora/</loc><lastmod>2026-11-28</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/web-dizajn-crna-gora/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/web-design-montenegro/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/web-dizajn-crna-gora/"/>
+  <url>
+    <loc>https://www.bokalab.me/blog/kako-izabrati-pravi-web-dizajn-za-firmu/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/kako-izabrati-pravi-web-dizajn-za-firmu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/how-to-choose-the-right-web-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/kako-izabrati-pravi-web-dizajn-za-firmu/"/>
   </url>
-  <url><loc>https://bokalab.me/usluge/redizajn-web-sajtova/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/redizajn-web-sajtova/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/website-redesign/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/redizajn-web-sajtova/"/>
+  <url>
+    <loc>https://www.bokalab.me/blog/kako-poboljsati-poziciju-firme-na-google-u/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/kako-poboljsati-poziciju-firme-na-google-u/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/how-to-improve-your-google-ranking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/kako-poboljsati-poziciju-firme-na-google-u/"/>
   </url>
-  <url><loc>https://bokalab.me/usluge/izrada-sajtova-za-restorane/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/izrada-sajtova-za-restorane/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/restaurant-websites/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/izrada-sajtova-za-restorane/"/>
+  <url>
+    <loc>https://www.bokalab.me/blog/kako-qr-meni-unapredjuje-poslovanje-restorana/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/kako-qr-meni-unapredjuje-poslovanje-restorana/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/how-qr-menus-help-restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/kako-qr-meni-unapredjuje-poslovanje-restorana/"/>
   </url>
-  <url><loc>https://bokalab.me/usluge/izrada-sajtova-za-hotele-i-apartmane/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/izrada-sajtova-za-hotele-i-apartmane/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/hotel-apartment-websites/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/izrada-sajtova-za-hotele-i-apartmane/"/>
+  <url>
+    <loc>https://www.bokalab.me/blog/koliko-kosta-izrada-web-sajta-u-crnoj-gori/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/koliko-kosta-izrada-web-sajta-u-crnoj-gori/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/how-much-does-a-website-cost-in-montenegro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/koliko-kosta-izrada-web-sajta-u-crnoj-gori/"/>
   </url>
-  <url><loc>https://bokalab.me/usluge/izrada-sajtova-za-turisticke-agencije/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/izrada-sajtova-za-turisticke-agencije/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/travel-agency-websites/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/izrada-sajtova-za-turisticke-agencije/"/>
+  <url>
+    <loc>https://www.bokalab.me/blog/qr-narucivanje-za-stolom-kako-funkcionise/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/qr-narucivanje-za-stolom-kako-funkcionise/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/qr-table-ordering-how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/qr-narucivanje-za-stolom-kako-funkcionise/"/>
   </url>
-  <url><loc>https://bokalab.me/usluge/izrada-qr-menija/</loc><lastmod>2026-11-28</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/izrada-qr-menija/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/qr-code-menus/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/izrada-qr-menija/"/>
+  <url>
+    <loc>https://www.bokalab.me/blog/sta-je-seo-optimizacija-i-zasto-je-vazna/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/sta-je-seo-optimizacija-i-zasto-je-vazna/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/what-is-seo-and-why-it-matters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/sta-je-seo-optimizacija-i-zasto-je-vazna/"/>
   </url>
-  <url><loc>https://bokalab.me/usluge/personalizovani-digitalni-meniji/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/personalizovani-digitalni-meniji/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/digital-menus/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/personalizovani-digitalni-meniji/"/>
+  <url>
+    <loc>https://www.bokalab.me/blog/zasto-je-profesionalni-sajt-vazan-za-restoran/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/zasto-je-profesionalni-sajt-vazan-za-restoran/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/why-your-restaurant-needs-a-website/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/zasto-je-profesionalni-sajt-vazan-za-restoran/"/>
   </url>
-  <url><loc>https://bokalab.me/usluge/seo-optimizacija/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/seo-optimizacija/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/seo-montenegro/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/seo-optimizacija/"/>
+  <url>
+    <loc>https://www.bokalab.me/blog/zasto-vasem-hotelu-treba-moderan-web-sajt/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/zasto-vasem-hotelu-treba-moderan-web-sajt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/why-your-hotel-needs-a-modern-website/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/zasto-vasem-hotelu-treba-moderan-web-sajt/"/>
   </url>
-  <url><loc>https://bokalab.me/usluge/dizajn-logotipa/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/dizajn-logotipa/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/logo-design-branding/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/dizajn-logotipa/"/>
+  <url>
+    <loc>https://www.bokalab.me/cjenovnik/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/cjenovnik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/cjenovnik/"/>
   </url>
-  <url><loc>https://bokalab.me/usluge/fotografisanje-i-video-za-sajt/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/fotografisanje-i-video-za-sajt/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/photo-video-production/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/fotografisanje-i-video-za-sajt/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/about/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/o-nama/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/o-nama/"/>
   </url>
-  <url><loc>https://bokalab.me/radovi/</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/radovi/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/work/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/radovi/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/blog/how-ai-search-changes-how-customers-find-businesses/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/kako-ai-pretraga-mijenja-nacin-na-koji-klijenti-nalaze-firme/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/how-ai-search-changes-how-customers-find-businesses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/kako-ai-pretraga-mijenja-nacin-na-koji-klijenti-nalaze-firme/"/>
   </url>
-  <url><loc>https://bokalab.me/o-nama/</loc><lastmod>2026-11-28</lastmod><priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/o-nama/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/about/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/o-nama/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/blog/how-much-does-a-website-cost-in-montenegro/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/koliko-kosta-izrada-web-sajta-u-crnoj-gori/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/how-much-does-a-website-cost-in-montenegro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/koliko-kosta-izrada-web-sajta-u-crnoj-gori/"/>
   </url>
-  <url><loc>https://bokalab.me/kontakt/</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/kontakt/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/contact/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/kontakt/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/blog/how-qr-menus-help-restaurants/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/kako-qr-meni-unapredjuje-poslovanje-restorana/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/how-qr-menus-help-restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/kako-qr-meni-unapredjuje-poslovanje-restorana/"/>
   </url>
-  <url><loc>https://bokalab.me/en/</loc><lastmod>2026-11-28</lastmod><priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/blog/how-to-choose-the-right-web-design/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/kako-izabrati-pravi-web-dizajn-za-firmu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/how-to-choose-the-right-web-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/kako-izabrati-pravi-web-dizajn-za-firmu/"/>
   </url>
-  <url><loc>https://bokalab.me/en/services/</loc><lastmod>2026-11-28</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/blog/how-to-improve-your-google-ranking/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/kako-poboljsati-poziciju-firme-na-google-u/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/how-to-improve-your-google-ranking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/kako-poboljsati-poziciju-firme-na-google-u/"/>
   </url>
-  <url><loc>https://bokalab.me/en/services/website-development/</loc><lastmod>2026-11-28</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/izrada-web-sajtova/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/website-development/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/izrada-web-sajtova/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/blog/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/"/>
   </url>
-  <url><loc>https://bokalab.me/en/services/web-design-montenegro/</loc><lastmod>2026-11-28</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/web-dizajn-crna-gora/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/web-design-montenegro/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/web-dizajn-crna-gora/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/blog/qr-table-ordering-how-it-works/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/qr-narucivanje-za-stolom-kako-funkcionise/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/qr-table-ordering-how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/qr-narucivanje-za-stolom-kako-funkcionise/"/>
   </url>
-  <url><loc>https://bokalab.me/en/services/website-redesign/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/redizajn-web-sajtova/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/website-redesign/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/redizajn-web-sajtova/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/blog/website-speed-why-every-second-costs-you-guests/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/brzina-sajta-zasto-svaka-sekunda-kosta-goste/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/website-speed-why-every-second-costs-you-guests/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/brzina-sajta-zasto-svaka-sekunda-kosta-goste/"/>
   </url>
-  <url><loc>https://bokalab.me/en/services/restaurant-websites/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/izrada-sajtova-za-restorane/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/restaurant-websites/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/izrada-sajtova-za-restorane/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/blog/what-is-seo-and-why-it-matters/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/sta-je-seo-optimizacija-i-zasto-je-vazna/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/what-is-seo-and-why-it-matters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/sta-je-seo-optimizacija-i-zasto-je-vazna/"/>
   </url>
-  <url><loc>https://bokalab.me/en/services/hotel-apartment-websites/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/izrada-sajtova-za-hotele-i-apartmane/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/hotel-apartment-websites/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/izrada-sajtova-za-hotele-i-apartmane/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/blog/why-your-hotel-needs-a-modern-website/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/zasto-vasem-hotelu-treba-moderan-web-sajt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/why-your-hotel-needs-a-modern-website/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/zasto-vasem-hotelu-treba-moderan-web-sajt/"/>
   </url>
-  <url><loc>https://bokalab.me/en/services/travel-agency-websites/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/izrada-sajtova-za-turisticke-agencije/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/travel-agency-websites/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/izrada-sajtova-za-turisticke-agencije/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/blog/why-your-restaurant-needs-a-website/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/blog/zasto-je-profesionalni-sajt-vazan-za-restoran/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/blog/why-your-restaurant-needs-a-website/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/blog/zasto-je-profesionalni-sajt-vazan-za-restoran/"/>
   </url>
-  <url><loc>https://bokalab.me/en/services/qr-code-menus/</loc><lastmod>2026-11-28</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/izrada-qr-menija/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/qr-code-menus/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/izrada-qr-menija/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/contact/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/kontakt/"/>
   </url>
-  <url><loc>https://bokalab.me/en/services/digital-menus/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/personalizovani-digitalni-meniji/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/digital-menus/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/personalizovani-digitalni-meniji/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/"/>
   </url>
-  <url><loc>https://bokalab.me/en/services/seo-montenegro/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/seo-optimizacija/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/seo-montenegro/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/seo-optimizacija/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/pricing/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/cjenovnik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/cjenovnik/"/>
   </url>
-  <url><loc>https://bokalab.me/en/services/logo-design-branding/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/dizajn-logotipa/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/logo-design-branding/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/dizajn-logotipa/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/services/backend-api-integrations/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/backend-i-api-integracije/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/backend-api-integrations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/backend-i-api-integracije/"/>
   </url>
-  <url><loc>https://bokalab.me/en/services/photo-video-production/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/fotografisanje-i-video-za-sajt/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/photo-video-production/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/fotografisanje-i-video-za-sajt/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/services/digital-menus/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/personalizovani-digitalni-meniji/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/digital-menus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/personalizovani-digitalni-meniji/"/>
   </url>
-  <url><loc>https://bokalab.me/en/work/</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/radovi/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/work/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/radovi/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/services/ecommerce-websites/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/izrada-online-prodavnica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/ecommerce-websites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/izrada-online-prodavnica/"/>
   </url>
-  <url><loc>https://bokalab.me/en/about/</loc><lastmod>2026-11-28</lastmod><priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/o-nama/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/about/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/o-nama/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/services/hotel-apartment-websites/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/izrada-sajtova-za-hotele-i-apartmane/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/hotel-apartment-websites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/izrada-sajtova-za-hotele-i-apartmane/"/>
   </url>
-  <url><loc>https://bokalab.me/en/contact/</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/kontakt/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/contact/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/kontakt/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/services/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/"/>
   </url>
-  <url><loc>https://bokalab.me/blog/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/services/logo-design-branding/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/dizajn-logotipa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/logo-design-branding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/dizajn-logotipa/"/>
   </url>
-  <url><loc>https://bokalab.me/blog/koliko-kosta-izrada-web-sajta-u-crnoj-gori/</loc><lastmod>2026-11-30</lastmod><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/koliko-kosta-izrada-web-sajta-u-crnoj-gori/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/how-much-does-a-website-cost-in-montenegro/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/koliko-kosta-izrada-web-sajta-u-crnoj-gori/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/services/mobile-app-development/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/mobilne-aplikacije/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/mobile-app-development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/mobilne-aplikacije/"/>
   </url>
-  <url><loc>https://bokalab.me/blog/zasto-je-profesionalni-sajt-vazan-za-restoran/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/zasto-je-profesionalni-sajt-vazan-za-restoran/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/why-your-restaurant-needs-a-website/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/zasto-je-profesionalni-sajt-vazan-za-restoran/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/services/photo-video-production/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/fotografisanje-i-video-za-sajt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/photo-video-production/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/fotografisanje-i-video-za-sajt/"/>
   </url>
-  <url><loc>https://bokalab.me/blog/kako-qr-meni-unapredjuje-poslovanje-restorana/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/kako-qr-meni-unapredjuje-poslovanje-restorana/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/how-qr-menus-help-restaurants/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/kako-qr-meni-unapredjuje-poslovanje-restorana/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/services/qr-code-menus/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/izrada-qr-menija/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/qr-code-menus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/izrada-qr-menija/"/>
   </url>
-  <url><loc>https://bokalab.me/blog/zasto-vasem-hotelu-treba-moderan-web-sajt/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/zasto-vasem-hotelu-treba-moderan-web-sajt/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/why-your-hotel-needs-a-modern-website/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/zasto-vasem-hotelu-treba-moderan-web-sajt/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/services/restaurant-websites/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/izrada-sajtova-za-restorane/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/restaurant-websites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/izrada-sajtova-za-restorane/"/>
   </url>
-  <url><loc>https://bokalab.me/blog/kako-poboljsati-poziciju-firme-na-google-u/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/kako-poboljsati-poziciju-firme-na-google-u/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/how-to-improve-your-google-ranking/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/kako-poboljsati-poziciju-firme-na-google-u/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/services/seo-montenegro/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/seo-optimizacija/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/seo-montenegro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/seo-optimizacija/"/>
   </url>
-  <url><loc>https://bokalab.me/blog/sta-je-seo-optimizacija-i-zasto-je-vazna/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/sta-je-seo-optimizacija-i-zasto-je-vazna/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/what-is-seo-and-why-it-matters/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/sta-je-seo-optimizacija-i-zasto-je-vazna/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/services/travel-agency-websites/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/izrada-sajtova-za-turisticke-agencije/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/travel-agency-websites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/izrada-sajtova-za-turisticke-agencije/"/>
   </url>
-  <url><loc>https://bokalab.me/blog/kako-izabrati-pravi-web-dizajn-za-firmu/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/kako-izabrati-pravi-web-dizajn-za-firmu/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/how-to-choose-the-right-web-design/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/kako-izabrati-pravi-web-dizajn-za-firmu/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/services/web-design-montenegro/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/web-dizajn-crna-gora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/web-design-montenegro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/web-dizajn-crna-gora/"/>
   </url>
-  <url><loc>https://bokalab.me/cjenovnik/</loc><lastmod>2026-11-30</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/cjenovnik/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/pricing/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/cjenovnik/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/services/website-development/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/izrada-web-sajtova/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/website-development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/izrada-web-sajtova/"/>
   </url>
-  <url><loc>https://bokalab.me/en/pricing/</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/cjenovnik/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/pricing/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/cjenovnik/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/services/website-redesign/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/redizajn-web-sajtova/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/website-redesign/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/redizajn-web-sajtova/"/>
   </url>
-  <url><loc>https://bokalab.me/blog/kako-ai-pretraga-mijenja-nacin-na-koji-klijenti-nalaze-firme/</loc><lastmod>2026-11-30</lastmod><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/kako-ai-pretraga-mijenja-nacin-na-koji-klijenti-nalaze-firme/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/how-ai-search-changes-how-customers-find-businesses/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/kako-ai-pretraga-mijenja-nacin-na-koji-klijenti-nalaze-firme/"/>
+  <url>
+    <loc>https://www.bokalab.me/en/work/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/radovi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/radovi/"/>
   </url>
-  <url><loc>https://bokalab.me/blog/brzina-sajta-zasto-svaka-sekunda-kosta-goste/</loc><lastmod>2026-11-30</lastmod><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/brzina-sajta-zasto-svaka-sekunda-kosta-goste/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/website-speed-why-every-second-costs-you-guests/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/brzina-sajta-zasto-svaka-sekunda-kosta-goste/"/>
+  <url>
+    <loc>https://www.bokalab.me/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/"/>
   </url>
-  <url><loc>https://bokalab.me/blog/qr-narucivanje-za-stolom-kako-funkcionise/</loc><lastmod>2026-11-30</lastmod><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/qr-narucivanje-za-stolom-kako-funkcionise/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/qr-table-ordering-how-it-works/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/qr-narucivanje-za-stolom-kako-funkcionise/"/>
+  <url>
+    <loc>https://www.bokalab.me/kontakt/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/kontakt/"/>
   </url>
-  <url><loc>https://bokalab.me/en/blog/</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/"/>
+  <url>
+    <loc>https://www.bokalab.me/o-nama/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/o-nama/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/o-nama/"/>
   </url>
-  <url><loc>https://bokalab.me/en/blog/how-much-does-a-website-cost-in-montenegro/</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/koliko-kosta-izrada-web-sajta-u-crnoj-gori/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/how-much-does-a-website-cost-in-montenegro/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/koliko-kosta-izrada-web-sajta-u-crnoj-gori/"/>
+  <url>
+    <loc>https://www.bokalab.me/radovi/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/radovi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/radovi/"/>
   </url>
-  <url><loc>https://bokalab.me/en/blog/why-your-restaurant-needs-a-website/</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/zasto-je-profesionalni-sajt-vazan-za-restoran/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/why-your-restaurant-needs-a-website/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/zasto-je-profesionalni-sajt-vazan-za-restoran/"/>
+  <url>
+    <loc>https://www.bokalab.me/usluge/backend-i-api-integracije/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/backend-i-api-integracije/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/backend-api-integrations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/backend-i-api-integracije/"/>
   </url>
-  <url><loc>https://bokalab.me/en/blog/how-qr-menus-help-restaurants/</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/kako-qr-meni-unapredjuje-poslovanje-restorana/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/how-qr-menus-help-restaurants/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/kako-qr-meni-unapredjuje-poslovanje-restorana/"/>
+  <url>
+    <loc>https://www.bokalab.me/usluge/dizajn-logotipa/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/dizajn-logotipa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/logo-design-branding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/dizajn-logotipa/"/>
   </url>
-  <url><loc>https://bokalab.me/en/blog/why-your-hotel-needs-a-modern-website/</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/zasto-vasem-hotelu-treba-moderan-web-sajt/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/why-your-hotel-needs-a-modern-website/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/zasto-vasem-hotelu-treba-moderan-web-sajt/"/>
+  <url>
+    <loc>https://www.bokalab.me/usluge/fotografisanje-i-video-za-sajt/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/fotografisanje-i-video-za-sajt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/photo-video-production/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/fotografisanje-i-video-za-sajt/"/>
   </url>
-  <url><loc>https://bokalab.me/en/blog/how-to-improve-your-google-ranking/</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/kako-poboljsati-poziciju-firme-na-google-u/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/how-to-improve-your-google-ranking/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/kako-poboljsati-poziciju-firme-na-google-u/"/>
+  <url>
+    <loc>https://www.bokalab.me/usluge/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/"/>
   </url>
-  <url><loc>https://bokalab.me/en/blog/what-is-seo-and-why-it-matters/</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/sta-je-seo-optimizacija-i-zasto-je-vazna/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/what-is-seo-and-why-it-matters/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/sta-je-seo-optimizacija-i-zasto-je-vazna/"/>
+  <url>
+    <loc>https://www.bokalab.me/usluge/izrada-online-prodavnica/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/izrada-online-prodavnica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/ecommerce-websites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/izrada-online-prodavnica/"/>
   </url>
-  <url><loc>https://bokalab.me/en/blog/how-to-choose-the-right-web-design/</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/kako-izabrati-pravi-web-dizajn-za-firmu/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/how-to-choose-the-right-web-design/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/kako-izabrati-pravi-web-dizajn-za-firmu/"/>
+  <url>
+    <loc>https://www.bokalab.me/usluge/izrada-qr-menija/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/izrada-qr-menija/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/qr-code-menus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/izrada-qr-menija/"/>
   </url>
-  <url><loc>https://bokalab.me/en/blog/how-ai-search-changes-how-customers-find-businesses/</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/kako-ai-pretraga-mijenja-nacin-na-koji-klijenti-nalaze-firme/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/how-ai-search-changes-how-customers-find-businesses/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/kako-ai-pretraga-mijenja-nacin-na-koji-klijenti-nalaze-firme/"/>
+  <url>
+    <loc>https://www.bokalab.me/usluge/izrada-sajtova-za-hotele-i-apartmane/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/izrada-sajtova-za-hotele-i-apartmane/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/hotel-apartment-websites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/izrada-sajtova-za-hotele-i-apartmane/"/>
   </url>
-  <url><loc>https://bokalab.me/en/blog/website-speed-why-every-second-costs-you-guests/</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/brzina-sajta-zasto-svaka-sekunda-kosta-goste/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/website-speed-why-every-second-costs-you-guests/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/brzina-sajta-zasto-svaka-sekunda-kosta-goste/"/>
+  <url>
+    <loc>https://www.bokalab.me/usluge/izrada-sajtova-za-restorane/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/izrada-sajtova-za-restorane/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/restaurant-websites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/izrada-sajtova-za-restorane/"/>
   </url>
-  <url><loc>https://bokalab.me/en/blog/qr-table-ordering-how-it-works/</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/blog/qr-narucivanje-za-stolom-kako-funkcionise/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/blog/qr-table-ordering-how-it-works/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/blog/qr-narucivanje-za-stolom-kako-funkcionise/"/>
+  <url>
+    <loc>https://www.bokalab.me/usluge/izrada-sajtova-za-turisticke-agencije/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/izrada-sajtova-za-turisticke-agencije/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/travel-agency-websites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/izrada-sajtova-za-turisticke-agencije/"/>
   </url>
-  <url><loc>https://bokalab.me/usluge/mobilne-aplikacije/</loc><lastmod>2026-12-01</lastmod><xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/mobilne-aplikacije/"/><xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/mobile-app-development/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/mobilne-aplikacije/"/></url>
-  <url><loc>https://bokalab.me/usluge/backend-i-api-integracije/</loc><lastmod>2026-12-01</lastmod><xhtml:link rel="alternate" hreflang="sr" href="https://bokalab.me/usluge/backend-i-api-integracije/"/><xhtml:link rel="alternate" hreflang="en" href="https://bokalab.me/en/services/backend-api-integrations/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://bokalab.me/usluge/backend-i-api-integracije/"/></url>
+  <url>
+    <loc>https://www.bokalab.me/usluge/izrada-web-sajtova/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/izrada-web-sajtova/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/website-development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/izrada-web-sajtova/"/>
+  </url>
+  <url>
+    <loc>https://www.bokalab.me/usluge/mobilne-aplikacije/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/mobilne-aplikacije/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/mobile-app-development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/mobilne-aplikacije/"/>
+  </url>
+  <url>
+    <loc>https://www.bokalab.me/usluge/personalizovani-digitalni-meniji/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/personalizovani-digitalni-meniji/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/digital-menus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/personalizovani-digitalni-meniji/"/>
+  </url>
+  <url>
+    <loc>https://www.bokalab.me/usluge/redizajn-web-sajtova/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/redizajn-web-sajtova/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/website-redesign/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/redizajn-web-sajtova/"/>
+  </url>
+  <url>
+    <loc>https://www.bokalab.me/usluge/seo-optimizacija/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/seo-optimizacija/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/seo-montenegro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/seo-optimizacija/"/>
+  </url>
+  <url>
+    <loc>https://www.bokalab.me/usluge/web-dizajn-crna-gora/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.bokalab.me/usluge/web-dizajn-crna-gora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bokalab.me/en/services/web-design-montenegro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bokalab.me/usluge/web-dizajn-crna-gora/"/>
+  </url>
 </urlset>
