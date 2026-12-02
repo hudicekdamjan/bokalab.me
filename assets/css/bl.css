@@ -1,7 +1,7 @@
 /* BokaLab redizajn 2026: sloj iznad style.css. Fiksna svijetla paleta + tamni "horizont" dijelovi, nezavisno od tamnog režima telefona. */
 :root{color-scheme:light;
   --night:#0B1E33;--deep:#12304F;--abyss:#071526;--line-d:#22405F;--sig:#2EF2FF;--fog:#A9BCCD;--mist:#EEF2F6;--stone:#D5DEE6;--slate:#4E6377;
-  --or:#FF5A1F;--or-h:#E8470F;--sun:#FFE14D;--ease:cubic-bezier(.2,.7,.1,1);--r:20px;
+  --or:#FF5A1F;--or-h:#FF7A45;--sun:#FFE14D;--ease:cubic-bezier(.2,.7,.1,1);--r:20px;
   --bg:#FFFFFF;--bg2:#EEF2F6;--card:#FFFFFF;--line:#DCE3EB;--ink:#0B1E33;--mut:#4E6377;--cyan:#0062C4}
 html,body{background:#fff}
 body{font-size:16.5px;-webkit-font-smoothing:antialiased}
@@ -21,7 +21,7 @@ h2{font-size:clamp(28px,3.8vw,48px)}
 .btn{border-radius:999px;font:700 15.5px Inter,sans-serif;letter-spacing:-.005em;transition:background-color .2s,border-color .2s,color .2s,transform .2s var(--ease)}
 .btn:active{transform:scale(.97)}
 .btn:hover{filter:none}
-.btn.p,.btn.p:visited{background:var(--or);color:#fff;box-shadow:0 10px 28px -14px var(--or)}
+.btn.p,.btn.p:visited{background:var(--or);color:var(--night);box-shadow:0 10px 28px -14px var(--or)}
 .btn.p:hover{background:var(--or-h)}
 .btn.s{border:1.5px solid #C3CFDA;color:var(--ink);background:#fff}
 .btn.s:hover{border-color:var(--ink)}
@@ -193,7 +193,7 @@ dialog::backdrop{background:rgba(7,21,38,.6)!important;backdrop-filter:blur(6px)
 .pk-ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex:none;background:var(--mist);color:var(--night)}
 .pk.hot .pk-ic{background:rgba(46,242,255,.12);color:var(--sig)}
 .pk-ic svg{width:24px;height:24px}
-.pk-tag{font:700 12px Inter,sans-serif;padding:5px 10px;border-radius:99px;background:var(--or);color:#fff;white-space:nowrap}
+.pk-tag{font:700 12px Inter,sans-serif;padding:5px 10px;border-radius:99px;background:var(--or);color:var(--night);white-space:nowrap}
 .pk-tag.soon{background:var(--sun);color:var(--night)}
 .pk-tag.fx{background:#E3F8EA;color:#0E7A3A}
 .pk h3{font-size:24px;margin:20px 0 4px}
@@ -262,6 +262,7 @@ dialog::backdrop{background:rgba(7,21,38,.6)!important;backdrop-filter:blur(6px)
 .x-why p{color:var(--slate);font-size:15.5px;line-height:1.55}
 .x-why .wi{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;color:#fff}
 .x-why .wi svg{width:26px;height:26px}
+.x-why .n::before{content:attr(data-n)}
 .x-why .n{position:absolute;right:22px;top:16px;font:800 64px/1 Montserrat,sans-serif;letter-spacing:-.05em;color:var(--mist)}
 
 /* RADOVI: studije slučaja */
@@ -567,15 +568,15 @@ a.card.post-c:hover .pc-ic{transform:translateY(-50%) rotate(0) scale(1.06)}
 .xo-f{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}
 .xo-pr{font:800 20px Montserrat,sans-serif;letter-spacing:-.02em;padding:6px 14px;border-radius:12px;background:var(--night);color:#fff}
 .xo-prs{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.xo-prs s{font:600 14px Inter,sans-serif;color:var(--slate)}
-.xo-prs em{font:800 12px Inter,sans-serif;font-style:normal;padding:4px 8px;border-radius:99px;background:var(--or);color:#fff}
+.xo-prs s{opacity:1;font:600 14px Inter,sans-serif;color:var(--slate)}
+.xo-prs em{font:800 12px Inter,sans-serif;font-style:normal;padding:4px 8px;border-radius:99px;background:var(--or);color:var(--night)}
 .x-mnt-pr{display:flex;align-items:baseline;gap:14px;margin-top:22px}
 .x-mnt-pr b{font:800 clamp(44px,5vw,64px)/1 Montserrat,sans-serif;letter-spacing:-.04em;color:var(--sig)}
 .x-mnt-pr span{color:#C9D7E3;font-weight:600}
 .x-mnt-pr.sm{margin-top:10px}.x-mnt-pr.sm b{font-size:32px;color:#fff}
 .xo-btn{display:inline-flex;align-items:center;gap:8px;border:0;background:none;font:700 14.5px Inter,sans-serif;color:var(--ink);cursor:pointer;padding:10px 0;min-height:44px}
 .xo-btn svg{width:16px;height:16px;transition:transform .3s var(--ease)}
-.xo-btn:hover{color:var(--or)}.xo-btn:hover svg{transform:translateX(4px)}
+.xo-btn:hover{color:var(--cyan)}.xo-btn:hover svg{transform:translateX(4px)}
 
 @media(max-width:1100px){
   .x-who-in,.x-reg,.x-mnt{grid-template-columns:minmax(0,1fr)}

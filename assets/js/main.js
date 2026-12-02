@@ -123,7 +123,7 @@ const HOURS = {1: [9, 16], 2: [9, 16], 3: [9, 16], 4: [9, 16], 5: [9, 16], 6: [9
   const toast = (scope, msg, err) => {
     const t = scope.querySelector && scope.querySelector('[data-toast]');
     if (!t) return;
-    t.innerHTML = '';
+    t.replaceChildren();
     const d = document.createElement('div');
     if (err) d.className = 'e';
     d.textContent = msg;
