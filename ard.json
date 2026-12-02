@@ -1,0 +1,17 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:www.bokalab.me:skills:bokalab-ponuda",
+      "displayName": "BokaLab: upit za ponudu",
+      "type": "application/agent-skills+md",
+      "url": "https://www.bokalab.me/agent-skills/bokalab-ponuda/SKILL.md",
+      "description": "Usluge i cijene BokaLab studija i priprema upita za besplatnu ponudu (web dizajn, izrada sajtova, QR meniji, SEO).",
+      "representativeQueries": [
+        "Koliko košta izrada sajta u Crnoj Gori?",
+        "Zatraži ponudu za sajt restorana ili hotela",
+        "Get a website quote from BokaLab"
+      ]
+    }
+  ]
+}
