@@ -51,8 +51,9 @@ Detaljno: [Cjenovnik](https://www.bokalab.me/cjenovnik/)
 
 - [Autouvoz.me](https://autouvoz.me): sajt za uvoz automobila (objavljen)
 - [Boka Seafood](https://bokaseafood.com): sajt restorana i farme školjki, Risan i Perast (objavljen)
-- Red Taxi Kotor i Tivat: sajt taxi službe (u izradi, javni pregled)
+- [Red Taxi Kotor i Tivat](https://www.redtaxikotor.com/): sajt taxi službe i aerodromskih transfera (objavljen)
 - Dovero Group: sajt za servis jahti (u izradi, javni pregled)
+- Apartments Kotor: sajt za apartmane u Kotoru (DEMO, u izradi)
 - Pregled svih radova: [Radovi](https://www.bokalab.me/radovi/)
 
 ## Česta pitanja
