@@ -12,6 +12,14 @@
     sw.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
   }));
 
+  // Cjenovnik na telefonu: dugme bira koji se paket prikazuje
+  document.querySelectorAll('.pl-tabs').forEach(t => t.addEventListener('click', e => {
+    const b = e.target.closest('button[data-i]');
+    if (!b) return;
+    t.closest('.pl').dataset.on = b.dataset.i;
+    t.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  }));
+
   // Redovi koji se listaju prstom moraju biti dostupni i tastaturom
   document.querySelectorAll('.swipe, .x-pk, .x-shore').forEach(e => { if (e.scrollWidth > e.clientWidth + 1 && !e.querySelector('a, button, summary')) e.tabIndex = 0; });
 

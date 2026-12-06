@@ -34,10 +34,11 @@
 Detaljno: [Cjenovnik](https://www.bokalab.me/cjenovnik/)
 
 - Web sajtovi (jednokratno plaćanje, uz godišnje održavanje); konačna cijena se može prilagoditi budžetu, besplatna ponuda obično u roku od jednog radnog dana
-  - Start od 100 €: do 5 stranica, crnogorski i engleski, prilagođen telefonu, osnovni SEO, SSL
-  - Biznis od 250 € (najpopularnije): do 10 stranica, galerija, forma za upit, SEO za svaku stranicu, Google Search Console i Google Business profil
-  - Turizam Pro od 400 €: do 15 stranica, upit za rezervaciju, stranice soba i tura, treći jezik gratis, napredni SEO
-- Održavanje sajta: od 200 € godišnje ili od 25 € mjesečno, zavisno od sajta (hosting, domen, sigurnosne kopije, praćenje rada, izmjene obično u roku od 24 h)
+  - Start od 100 €: do 3 stranice (Početna, O nama, Kontakt), ME i EN, prilagođen telefonu, WhatsApp, Viber i poziv na klik, Google mapa i SEO osnova
+  - Biznis od 250 € (najpopularnije): do 7 stranica, ME i EN + jedan jezik po želji, kontakt forma i galerija, Google Business profil
+  - Premium od 400 €: do 10 stranica, ME i EN + jedan jezik besplatno (četvrti za pola cijene), napredni SEO, upit za rezervaciju i blog
+  - Premium+ od 800 € (novo): sve iz Premium, do 15 stranica, do 6 jezika besplatno, admin panel za vlasnika, dodavanje usluga i proizvoda, plaćanje karticama (ugovor s bankom i provizija nisu uključeni), obuka
+- Održavanje sajta: od 150 € godišnje ili od 25 € mjesečno, zavisno od sajta (hosting, domen, sigurnosne kopije, praćenje rada, izmjene obično u roku od 24 h)
 - Dodatni jezik: 20 € (akcija: treći jezik gratis, svaki sljedeći 15 €)
 - Redizajn sajta, online prodavnice, mobilne aplikacije i backend: po mjeri
 - Lokalni SEO start: 150 € (praznični popust 30%); SEO mjesečno: 120 €/mj ili 1000 €/god
@@ -60,7 +61,7 @@ Detaljno: [Cjenovnik](https://www.bokalab.me/cjenovnik/)
 
 ### Koliko košta izrada sajta?
 
-Paketi kreću od 100 € (Start), 250 € (Biznis) i 400 € (Turizam Pro), uz godišnje održavanje od 200 €. Konačnu cijenu prilagođavamo vašim potrebama i budžetu, a besplatnu ponudu dobijate obično u roku od jednog radnog dana.
+Paketi kreću od 100 € (Start), 250 € (Biznis), 400 € (Premium) i 800 € (Premium+), uz godišnje održavanje od 150 €. Konačnu cijenu prilagođavamo vašim potrebama i budžetu, a besplatnu ponudu dobijate obično u roku od jednog radnog dana.
 
 ### Koliko traje izrada sajta?
 
@@ -72,7 +73,7 @@ Da. Svaki sajt dobija osnovnu SEO optimizaciju: jedinstvene naslove i opise stra
 
 ### Koliko košta održavanje sajta?
 
-Održavanje košta od 200 € godišnje (ili od 25 € mjesečno), jer nije svaki sajt isti za održavanje. Uključuje hosting, domen, sigurnosne kopije, praćenje rada sajta i izmjene sadržaja, obično u roku od 24 sata, zavisno od obima.
+Održavanje košta od 150 € godišnje (ili od 25 € mjesečno), jer nije svaki sajt isti za održavanje. Uključuje hosting, domen, sigurnosne kopije, praćenje rada sajta i izmjene sadržaja, obično u roku od 24 sata, zavisno od obima.
 
 ### Da li pravite online prodavnice?
 
